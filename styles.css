@@ -325,7 +325,7 @@ footer p {
     margin-bottom: 1.5rem;
     padding: 0.85rem 1.15rem;
     background: transparent;
-    border: 1px solid var(--border-color);
+    border: 1.5px solid var(--link-color);
     border-radius: 6px;
     text-align: left;
     font-size: 1rem;
