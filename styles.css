@@ -374,6 +374,40 @@ footer p {
     margin-bottom: 1rem;
 }
 
+.research-pillars {
+    list-style: none;
+    margin: 0.75rem 0 1.25rem;
+    text-align: left;
+}
+
+.research-pillars li {
+    position: relative;
+    padding-left: 1.25rem;
+    margin-bottom: 0.7rem;
+}
+
+.research-pillars li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--link-color);
+}
+
+.research-pillars strong {
+    color: var(--heading-color);
+}
+
+.pillar-papers {
+    display: block;
+    font-size: 0.88rem;
+    opacity: 0.85;
+    margin-top: 0.15rem;
+}
+
 /* Publication impact (downloads, stars) */
 .publication-impact {
     margin-top: 0.75rem;
