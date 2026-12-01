@@ -402,10 +402,10 @@ footer p {
 }
 
 .pillar-papers {
-    display: block;
-    font-size: 0.88rem;
-    opacity: 0.85;
-    margin-top: 0.15rem;
+    display: inline;
+    margin-left: 0.3rem;
+    font-size: 0.9rem;
+    opacity: 0.82;
 }
 
 /* Publication impact (downloads, stars) */
